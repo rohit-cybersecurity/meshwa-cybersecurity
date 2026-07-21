@@ -12,7 +12,7 @@
 ~H
 # Command Line History (newest to oldest):
 :x
-|2,0,1784172596,,"x"
+|2,0,1784283341,,"x"
 
 # Search String History (newest to oldest):
 
@@ -25,14 +25,24 @@
 # Registers:
 
 # File marks:
-'0  1  16  ~/index.html
-|4,48,1,16,1784172596,"~/index.html"
+'0  1  0  ~/.git/MERGE_MSG
+|4,48,1,0,1784283341,"~/.git/MERGE_MSG"
+'1  1  16  ~/index.html
+|4,49,1,16,1784172596,"~/index.html"
 
 # Jumplist (newest first):
+-'  1  0  ~/.git/MERGE_MSG
+|4,39,1,0,1784283341,"~/.git/MERGE_MSG"
+-'  1  16  ~/index.html
+|4,39,1,16,1784172596,"~/index.html"
 -'  1  16  ~/index.html
 |4,39,1,16,1784172596,"~/index.html"
 
 # History of marks within files (newest to oldest):
+
+> ~/.git/MERGE_MSG
+	*	1784283334	0
+	"	1	0
 
 > ~/index.html
 	*	1784172594	0
